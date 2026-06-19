@@ -1,0 +1,6 @@
+This directory should contain the image assets for your dental clinic website:
+
+1. doctor.jpg: A professional portrait of Dr. Charu Anand (Ground Floor, 40A, C5B Block, Janakpuri). Size recommendation: 600x750px (vertical orientation).
+2. clinic-og-image.jpg: The Open Graph link sharing preview image. Size recommendation: 1200x630px.
+
+Simply replace the files in this directory with your actual photographs, using the same names. The website will automatically detect and load them.
